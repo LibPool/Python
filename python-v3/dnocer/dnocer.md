@@ -1,0 +1,24 @@
+# dnocer
+
+> 标签: Python
+
+## 简介
+
+Project-wide developer intelligence and safe repair companion
+
+## 官网
+
+- 官网：https://pypi.org/project/dnocer/
+- PyPI 项目页：https://pypi.org/project/dnocer/
+
+## 历史版本号
+
+- 当前版本：1.0.0
+
+- 1.0.0
+
+## 获取地址
+
+- pip 安装：`pip install dnocer`
+- 下载页面：https://pypi.org/project/dnocer/#files
+- 运行要求：Python >=3.11

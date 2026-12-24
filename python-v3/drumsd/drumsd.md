@@ -1,0 +1,24 @@
+# drumsd
+
+> 标签: Python
+
+## 简介
+
+Holds the drumsd name on PyPI. drumsd itself is a Linux daemon installed from a signed release; the Python SDK is drums-sdk.
+
+## 官网
+
+- 官网：https://github.com/Drums-Labs/drumsd
+- PyPI 项目页：https://pypi.org/project/drumsd/
+
+## 历史版本号
+
+- 当前版本：0.0.1
+
+- 0.0.1
+
+## 获取地址
+
+- pip 安装：`pip install drumsd`
+- 下载页面：https://pypi.org/project/drumsd/#files
+- 运行要求：Python >=3.9
