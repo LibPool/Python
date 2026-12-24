@@ -1,0 +1,29 @@
+# realstop
+
+> 标签: Python
+
+## 简介
+
+Catches coding agents handing back work: a Claude Code Stop hook, its judge, and the realstop command.
+
+## 官网
+
+- 官网：https://decisiontune.com/realstop/
+- 源码仓库：https://github.com/decision-tune/realstop
+- PyPI 项目页：https://pypi.org/project/realstop/
+
+## 历史版本号
+
+- 当前版本：0.2.2
+
+- 0.1.0
+- 0.1.1
+- 0.2.0
+- 0.2.1
+- 0.2.2
+
+## 获取地址
+
+- pip 安装：`pip install realstop`
+- 下载页面：https://pypi.org/project/realstop/#files
+- 运行要求：Python >=3.9

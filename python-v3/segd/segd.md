@@ -1,0 +1,24 @@
+# segd
+
+> 标签: Python
+
+## 简介
+
+Python SEG-D and UKOOA P1/90 I/O with Cloud Support and Schemas
+
+## 官网
+
+- 官网：https://pypi.org/project/segd/
+- PyPI 项目页：https://pypi.org/project/segd/
+
+## 历史版本号
+
+- 当前版本：0.1.1
+
+- 0.1.1
+
+## 获取地址
+
+- pip 安装：`pip install segd`
+- 下载页面：https://pypi.org/project/segd/#files
+- 运行要求：Python <3.14,>=3.11

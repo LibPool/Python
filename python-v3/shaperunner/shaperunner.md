@@ -1,0 +1,26 @@
+# shaperunner
+
+> 标签: Python
+
+## 简介
+
+Rotating 3D wireframes drawn as ASCII art, in their own window or in the terminal
+
+## 官网
+
+- 官网：https://github.com/wolfybird/shaperunner
+- PyPI 项目页：https://pypi.org/project/shaperunner/
+
+## 历史版本号
+
+- 当前版本：10.5
+
+- 10.3
+- 10.4
+- 10.5
+
+## 获取地址
+
+- pip 安装：`pip install shaperunner`
+- 下载页面：https://pypi.org/project/shaperunner/#files
+- 运行要求：Python >=3.10

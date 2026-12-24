@@ -1,0 +1,27 @@
+# sendproof-sqlalchemy
+
+> 标签: Python
+
+## 简介
+
+SQLAlchemy rollback previews and change capture for Sendproof.
+
+## 官网
+
+- 官网：https://github.com/mprync/sendproof/tree/main/adapters/python/sqlalchemy
+- 源码仓库：https://github.com/mprync/sendproof
+- PyPI 项目页：https://pypi.org/project/sendproof-sqlalchemy/
+
+## 历史版本号
+
+- 当前版本：0.1.0a3
+
+- 0.1.0a1
+- 0.1.0a2
+- 0.1.0a3
+
+## 获取地址
+
+- pip 安装：`pip install sendproof-sqlalchemy`
+- 下载页面：https://pypi.org/project/sendproof-sqlalchemy/#files
+- 运行要求：Python >=3.10
