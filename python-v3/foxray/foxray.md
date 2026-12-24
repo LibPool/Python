@@ -1,0 +1,24 @@
+# foxray
+
+> 标签: Python
+
+## 简介
+
+A light error tracker that accepts errors from the Sentry SDKs. Works as a Django app or a single small process.
+
+## 官网
+
+- 官网：https://github.com/askrobots/foxray
+- PyPI 项目页：https://pypi.org/project/foxray/
+
+## 历史版本号
+
+- 当前版本：0.1.2
+
+- 0.1.2
+
+## 获取地址
+
+- pip 安装：`pip install foxray`
+- 下载页面：https://pypi.org/project/foxray/#files
+- 运行要求：Python >=3.10
