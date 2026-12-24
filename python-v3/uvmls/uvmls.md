@@ -1,0 +1,26 @@
+# uvmls
+
+> 标签: Python
+
+## 简介
+
+UVM-aware SystemVerilog language server built on slang
+
+## 官网
+
+- 官网：https://github.com/ElegantUVM/uvm-language-server
+- 源码仓库：https://github.com/ElegantUVM/uvm-language-server.git
+- PyPI 项目页：https://pypi.org/project/uvmls/
+
+## 历史版本号
+
+- 当前版本：0.1.1
+
+- 0.1.0
+- 0.1.1
+
+## 获取地址
+
+- pip 安装：`pip install uvmls`
+- 下载页面：https://pypi.org/project/uvmls/#files
+- 运行要求：Python >=3.11

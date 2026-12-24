@@ -1,0 +1,37 @@
+# vulnscout
+
+> 标签: Python
+
+## 简介
+
+Turns a dependency vulnerability scan into a ranked, source-cited action list.
+
+## 官网
+
+- 官网：https://pypi.org/project/vulnscout/
+- 源码仓库：https://github.com/doanxem99/vulnscout
+- PyPI 项目页：https://pypi.org/project/vulnscout/
+
+## 历史版本号
+
+- 当前版本：0.9.8
+
+- 0.7.1
+- 0.8.0
+- 0.8.1
+- 0.9.0
+- 0.9.1
+- 0.9.2
+- 0.9.3
+- 0.9.4
+- 0.9.5
+- 0.9.6
+- 0.9.7
+- 0.9.8
+- 共 14 个版本，完整清单见 PyPI。
+
+## 获取地址
+
+- pip 安装：`pip install vulnscout`
+- 下载页面：https://pypi.org/project/vulnscout/#files
+- 运行要求：Python >=3.12
