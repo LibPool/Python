@@ -1,0 +1,27 @@
+# steel-sections
+
+> 标签: Python
+
+## 简介
+
+Steel section weights, dimensions and properties: IS 808 (ISMB, ISMC, ISA), IPE, HEA, HEB, UPN, pipe schedules, rebar and sheet gauges. No dependencies. Includes an MCP server for AI assistants.
+
+## 官网
+
+- 官网：https://steelweight-calculator.com/
+- PyPI 项目页：https://pypi.org/project/steel-sections/
+
+## 历史版本号
+
+- 当前版本：0.2.2
+
+- 0.1.0
+- 0.2.0
+- 0.2.1
+- 0.2.2
+
+## 获取地址
+
+- pip 安装：`pip install steel-sections`
+- 下载页面：https://pypi.org/project/steel-sections/#files
+- 运行要求：Python >=3.8
