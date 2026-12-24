@@ -1,0 +1,24 @@
+# minecraft1345
+
+> 标签: Python
+
+## 简介
+
+Minecraft eto moja shyzn
+
+## 官网
+
+- 官网：https://pypi.org/project/minecraft1345/
+- PyPI 项目页：https://pypi.org/project/minecraft1345/
+
+## 历史版本号
+
+- 当前版本：0.0.1
+
+- 0.0.1
+
+## 获取地址
+
+- pip 安装：`pip install minecraft1345`
+- 下载页面：https://pypi.org/project/minecraft1345/#files
+- 运行要求：Python >=3.10

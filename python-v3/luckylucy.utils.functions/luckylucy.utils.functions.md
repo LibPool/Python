@@ -1,0 +1,24 @@
+# luckylucy.utils.functions
+
+> 标签: Python
+
+## 简介
+
+A collection of utilities I use across different projects (luckylucy.utils.functions)
+
+## 官网
+
+- 官网：https://github.com/luckydonald/luckylucy.utils
+- PyPI 项目页：https://pypi.org/project/luckylucy.utils.functions/
+
+## 历史版本号
+
+- 当前版本：1.85rc1
+
+- 1.85rc1
+
+## 获取地址
+
+- pip 安装：`pip install luckylucy.utils.functions`
+- 下载页面：https://pypi.org/project/luckylucy.utils.functions/#files
+- 运行要求：Python !=3.0.*,!=3.1.*,>=2.7
