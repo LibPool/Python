@@ -1,0 +1,27 @@
+# hypnosis
+
+> 标签: Python
+
+## 简介
+
+Bounded harness execution, orchestration and a Carets application.
+
+## 官网
+
+- 官网：https://pypi.org/project/hypnosis/
+- 源码仓库：https://github.com/wispsy/hypnosis
+- PyPI 项目页：https://pypi.org/project/hypnosis/
+
+## 历史版本号
+
+- 当前版本：0.2.1
+
+- 0.1.0a1
+- 0.2.0
+- 0.2.1
+
+## 获取地址
+
+- pip 安装：`pip install hypnosis`
+- 下载页面：https://pypi.org/project/hypnosis/#files
+- 运行要求：Python >=3.14

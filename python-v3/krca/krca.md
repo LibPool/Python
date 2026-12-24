@@ -1,0 +1,28 @@
+# krca
+
+> 标签: Python
+
+## 简介
+
+Audit CPU, memory, requests and limits of Kubernetes containers
+
+## 官网
+
+- 官网：https://github.com/upszot/kubectl-resource-container-audit
+- PyPI 项目页：https://pypi.org/project/krca/
+
+## 历史版本号
+
+- 当前版本：6.2.1
+
+- 6.0
+- 6.1.10
+- 6.1.9
+- 6.2.0
+- 6.2.1
+
+## 获取地址
+
+- pip 安装：`pip install krca`
+- 下载页面：https://pypi.org/project/krca/#files
+- 运行要求：Python >=3.12

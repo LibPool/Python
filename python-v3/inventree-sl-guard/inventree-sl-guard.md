@@ -1,0 +1,25 @@
+# inventree-sl-guard
+
+> 标签: Python
+
+## 简介
+
+SL Guard: protect InvenTree stock locations by type, with controlled relocation and bulk assignment
+
+## 官网
+
+- 官网：https://github.com/SntPartizan/inventree-sl-guard
+- PyPI 项目页：https://pypi.org/project/inventree-sl-guard/
+
+## 历史版本号
+
+- 当前版本：0.3.2
+
+- 0.3.1
+- 0.3.2
+
+## 获取地址
+
+- pip 安装：`pip install inventree-sl-guard`
+- 下载页面：https://pypi.org/project/inventree-sl-guard/#files
+- 运行要求：Python >=3.11

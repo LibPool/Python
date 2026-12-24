@@ -1,0 +1,25 @@
+# hobkin-lore
+
+> 标签: Python
+
+## 简介
+
+Reference packs for languages and their tools, that an agent looks things up in instead of holding them in context: one SQLite file each, installed as a skill for hobkin or Claude Code.
+
+## 官网
+
+- 官网：https://github.com/frank-lynam/hobkin-lore
+- PyPI 项目页：https://pypi.org/project/hobkin-lore/
+
+## 历史版本号
+
+- 当前版本：0.2.1
+
+- 0.2.0
+- 0.2.1
+
+## 获取地址
+
+- pip 安装：`pip install hobkin-lore`
+- 下载页面：https://pypi.org/project/hobkin-lore/#files
+- 运行要求：Python >=3.9

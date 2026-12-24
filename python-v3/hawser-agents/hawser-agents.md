@@ -1,0 +1,26 @@
+# hawser-agents
+
+> 标签: Python
+
+## 简介
+
+Run agents against OpenAI, Anthropic, Gemini or a local model and resume them after a crash, a restart or an approval.
+
+## 官网
+
+- 官网：https://github.com/d2a8k3u/hawser-agents
+- PyPI 项目页：https://pypi.org/project/hawser-agents/
+
+## 历史版本号
+
+- 当前版本：0.1.2
+
+- 0.1.0
+- 0.1.1
+- 0.1.2
+
+## 获取地址
+
+- pip 安装：`pip install hawser-agents`
+- 下载页面：https://pypi.org/project/hawser-agents/#files
+- 运行要求：Python >=3.11
