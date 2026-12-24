@@ -1,0 +1,25 @@
+# bitsopay
+
+> 标签: Python
+
+## 简介
+
+Dynamic UPI QR codes and tamper-proof payment links from a UPI ID and amount. Zero-gateway, merchant-verified payments.
+
+## 官网
+
+- 官网：https://github.com/Sudharsansm/Bitsopay
+- PyPI 项目页：https://pypi.org/project/bitsopay/
+
+## 历史版本号
+
+- 当前版本：0.1.1
+
+- 0.1.0
+- 0.1.1
+
+## 获取地址
+
+- pip 安装：`pip install bitsopay`
+- 下载页面：https://pypi.org/project/bitsopay/#files
+- 运行要求：Python >=3.11
