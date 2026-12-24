@@ -1,0 +1,27 @@
+# odoo-addon-product-tag-multi-company
+
+> 标签: Python
+
+## 简介
+
+This module add multi-company management to product tag
+
+## 官网
+
+- 官网：https://github.com/OCA/multi-company
+- PyPI 项目页：https://pypi.org/project/odoo-addon-product-tag-multi-company/
+
+## 历史版本号
+
+- 当前版本：20.0.1.0.0.5
+
+- 19.0.1.0.0.2
+- 19.0.1.0.0.4
+- 20.0.1.0.0.2
+- 20.0.1.0.0.3
+- 20.0.1.0.0.5
+
+## 获取地址
+
+- pip 安装：`pip install odoo-addon-product-tag-multi-company`
+- 下载页面：https://pypi.org/project/odoo-addon-product-tag-multi-company/#files

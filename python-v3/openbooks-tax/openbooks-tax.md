@@ -1,0 +1,24 @@
+# openbooks-tax
+
+> 标签: Python
+
+## 简介
+
+Open Books providers for tax and ledger documents: Form 26AS, AIS, FIRA, Form 1099-B, trial balance
+
+## 官网
+
+- 官网：https://pypi.org/project/openbooks-tax/
+- PyPI 项目页：https://pypi.org/project/openbooks-tax/
+
+## 历史版本号
+
+- 当前版本：0.1.0
+
+- 0.1.0
+
+## 获取地址
+
+- pip 安装：`pip install openbooks-tax`
+- 下载页面：https://pypi.org/project/openbooks-tax/#files
+- 运行要求：Python >=3.11
