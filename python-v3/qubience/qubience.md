@@ -1,0 +1,25 @@
+# qubience
+
+> 标签: Python
+
+## 简介
+
+Python SDK for Qubience — quantum error mitigation API
+
+## 官网
+
+- 官网：https://qubience.com
+- PyPI 项目页：https://pypi.org/project/qubience/
+
+## 历史版本号
+
+- 当前版本：0.2.2
+
+- 0.2.1
+- 0.2.2
+
+## 获取地址
+
+- pip 安装：`pip install qubience`
+- 下载页面：https://pypi.org/project/qubience/#files
+- 运行要求：Python >=3.10
